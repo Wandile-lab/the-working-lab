@@ -1,0 +1,156 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1000 700"
+     fill="none">
+
+  <title>WANDILE-LAB — Isometric L-shaped room</title>
+  <desc>
+    Industrial engineering workspace with an L-shaped concrete
+    floor, three raised walls and an open foreground.
+  </desc>
+
+  <defs>
+    <linearGradient id="floor" x1="200" y1="220" x2="830" y2="460"
+                    gradientUnits="userSpaceOnUse">
+      <stop stop-color="#354555"/>
+      <stop offset="1" stop-color="#1A2632"/>
+    </linearGradient>
+
+    <linearGradient id="back-wall" x1="500" y1="40" x2="830" y2="388"
+                    gradientUnits="userSpaceOnUse">
+      <stop stop-color="#394B5C"/>
+      <stop offset="1" stop-color="#253443"/>
+    </linearGradient>
+
+    <linearGradient id="left-wall" x1="198" y1="74" x2="500" y2="220"
+                    gradientUnits="userSpaceOnUse">
+      <stop stop-color="#303F4E"/>
+      <stop offset="1" stop-color="#1B2834"/>
+    </linearGradient>
+
+    <linearGradient id="right-wall" x1="709" y1="150" x2="830" y2="388"
+                    gradientUnits="userSpaceOnUse">
+      <stop stop-color="#344555"/>
+      <stop offset="1" stop-color="#202C39"/>
+    </linearGradient>
+
+    <radialGradient id="floor-light">
+      <stop stop-color="#E18A35" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#E18A35" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="ground-shadow" x="-30%" y="-30%"
+            width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <!-- Ground shadow -->
+  <path
+    d="M500 245 L865 400 L735 475 L390 520 L170 400 Z"
+    fill="#080D13"
+    opacity=".55"
+    filter="url(#ground-shadow)"
+  />
+
+  <!-- LEFT WALL: A-F -->
+  <path
+    d="M500 220
+       L198 374
+       L198 194
+       L500 40 Z"
+    fill="url(#left-wall)"
+    stroke="#718192"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+
+  <!-- REAR WALL: A-B -->
+  <path
+    d="M500 220
+       L830 388
+       L830 208
+       L500 40 Z"
+    fill="url(#back-wall)"
+    stroke="#718192"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+
+  <!-- RIGHT RETURN WALL: B-C -->
+  <path
+    d="M830 388
+       L709 450
+       L709 270
+       L830 208 Z"
+    fill="url(#right-wall)"
+    stroke="#718192"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+
+  <!-- L-SHAPED CONCRETE FLOOR -->
+  <path
+    d="M500 220
+       L830 388
+       L709 450
+       L561 374
+       L379 466
+       L198 374
+       Z"
+    fill="url(#floor)"
+    stroke="#82909C"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+
+  <!-- Subtle warm floor illumination -->
+  <ellipse
+    cx="495"
+    cy="355"
+    rx="260"
+    ry="115"
+    fill="url(#floor-light)"
+  />
+
+  <!-- Concrete surface joints -->
+  <g stroke="#A9B6C2"
+     stroke-opacity=".12"
+     stroke-width="2">
+
+    <path d="M420 261 L750 429"/>
+    <path d="M340 302 L670 470"/>
+    <path d="M560 251 L258 405"/>
+    <path d="M620 282 L318 436"/>
+  </g>
+
+  <!-- Rear wall panel seams -->
+  <g stroke="#A9B6C2"
+     stroke-opacity=".17"
+     stroke-width="2">
+
+    <path d="M600 91 L600 271"/>
+    <path d="M700 142 L700 322"/>
+    <path d="M770 178 L770 358"/>
+  </g>
+
+  <!-- Left wall panel seams -->
+  <g stroke="#A9B6C2"
+     stroke-opacity=".15"
+     stroke-width="2">
+
+    <path d="M300 142 L300 322"/>
+    <path d="M400 91 L400 271"/>
+  </g>
+
+  <!-- Structural edges -->
+  <g stroke="#E18A35"
+     stroke-opacity=".48"
+     stroke-width="4">
+
+    <path d="M561 374 L379 466"/>
+    <path d="M379 466 L198 374"/>
+  </g>
+
+</svg>
+
