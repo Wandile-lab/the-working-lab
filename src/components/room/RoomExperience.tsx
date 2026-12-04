@@ -7,12 +7,12 @@ import type { RoomObject } from './roomObjects'
 import type { MouseEvent } from 'react'
 
 const hotspotPositions: Record<string, { left: string; top: string }> = {
-  workstation: { left: '39%', top: '48%' },
-  'server-rack': { left: '73%', top: '43%' },
+  workstation: { left: '39%', top: '68%' },
+  'server-rack': { left: '78%', top: '43%' },
   whiteboard: { left: '55%', top: '20%' },
-  notebook: { left: '48%', top: '43%' },
-  archive: { left: '29%', top: '49%' },
-  monitor: { left: '67%', top: '55%' },
+  notebook: { left: '55%', top: '49%' },
+  archive: { left: '17%', top: '58%' },
+  monitor: { left: '72%', top: '68%' },
 }
 
 function RoomExperience() {
@@ -63,6 +63,13 @@ function RoomExperience() {
             <img
               className="room-shell"
               src="/assets/room/room-shell.svg"
+              alt=""
+              aria-hidden="true"
+            />
+
+            <img
+              className="room-furniture workstation-artwork"
+              src="/assets/room/workstation.svg"
               alt=""
               aria-hidden="true"
             />

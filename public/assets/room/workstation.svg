@@ -1,0 +1,131 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1000 700"
+     fill="none">
+
+  <title>WANDILE-LAB engineering workstation</title>
+
+  <defs>
+    <linearGradient id="desktop" x1="300" y1="280" x2="540" y2="390">
+      <stop stop-color="#526170"/>
+      <stop offset="1" stop-color="#202C39"/>
+    </linearGradient>
+
+    <linearGradient id="monitor" x1="390" y1="190" x2="480" y2="260">
+      <stop stop-color="#527FA5"/>
+      <stop offset="1" stop-color="#111923"/>
+    </linearGradient>
+
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8999A8"/>
+      <stop offset="1" stop-color="#344454"/>
+    </linearGradient>
+
+    <filter id="deskShadow">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+  <g transform="translate(120 70) scale(0.72)">
+
+  <!-- Ground shadow -->
+  <path d="M275 430 L430 350 L590 425 L425 510 Z"
+        fill="#080D13" opacity=".5" filter="url(#deskShadow)"/>
+
+  <!-- Monitor stands -->
+  <path d="M405 265 L405 290 L397 294 L397 270 Z"
+        fill="url(#metal)"/>
+  <path d="M485 285 L485 309 L477 313 L477 289 Z"
+        fill="url(#metal)"/>
+
+  <!-- Left monitor -->
+  <path d="M350 195 L415 163 L455 184 L390 218 Z"
+        fill="#111923" stroke="#8999A8" stroke-width="3"/>
+  <path d="M357 197 L415 169 L448 186 L390 213 Z"
+        fill="url(#monitor)"/>
+
+  <!-- Left monitor interface -->
+  <g stroke="#E9E4D9" stroke-opacity=".7" stroke-width="2">
+    <path d="M367 196 L396 182"/>
+    <path d="M367 202 L387 192"/>
+    <path d="M398 185 L430 200"/>
+  </g>
+
+  <!-- Right monitor -->
+  <path d="M435 224 L500 192 L540 213 L475 246 Z"
+        fill="#111923" stroke="#8999A8" stroke-width="3"/>
+  <path d="M442 226 L500 198 L533 215 L475 241 Z"
+        fill="#172A3A"/>
+
+  <!-- Right monitor dashboard -->
+  <g stroke="#527FA5" stroke-width="3">
+    <path d="M452 226 L464 220 L475 226 L487 210"/>
+    <path d="M495 218 L518 207"/>
+  </g>
+
+  <!-- Monitor indicator -->
+  <circle cx="476" cy="244" r="2" fill="#E18A35"/>
+
+  <!-- Desk frame and legs -->
+  <path d="M315 350 L315 430 L325 435 L325 355 Z"
+        fill="url(#metal)"/>
+  <path d="M515 390 L515 467 L525 462 L525 385 Z"
+        fill="url(#metal)"/>
+  <path d="M430 390 L430 473 L440 478 L440 395 Z"
+        fill="#344454"/>
+
+  <!-- Desktop front edge -->
+  <path d="M280 330 L435 250 L575 320 L420 402 Z"
+        fill="url(#desktop)" stroke="#8999A8" stroke-width="3"/>
+
+  <path d="M280 330 L420 402 L420 416 L280 344 Z"
+        fill="#17222E" stroke="#344454" stroke-width="2"/>
+
+  <path d="M420 402 L575 320 L575 334 L420 416 Z"
+        fill="#111923" stroke="#344454" stroke-width="2"/>
+
+  <!-- Keyboard -->
+  <path d="M375 340 L425 314 L465 334 L415 360 Z"
+        fill="#111923" stroke="#8999A8" stroke-width="2"/>
+
+  <g stroke="#527FA5" stroke-opacity=".65" stroke-width="2">
+    <path d="M387 339 L425 320"/>
+    <path d="M396 344 L434 325"/>
+    <path d="M405 349 L443 330"/>
+  </g>
+
+  <!-- Mouse -->
+  <path d="M474 332 Q483 325 492 330 Q498 336 489 342 Q480 346 474 339 Z"
+        fill="#17222E" stroke="#8999A8" stroke-width="2"/>
+
+  <!-- Desk lamp base -->
+  <ellipse cx="330" cy="314" rx="17" ry="8"
+           fill="#111923" stroke="#8999A8" stroke-width="2"/>
+
+  <!-- Desk lamp arm -->
+  <path d="M330 309 L343 276 L365 265"
+        stroke="#8999A8" stroke-width="5"
+        stroke-linecap="round"/>
+
+  <!-- Lamp shade -->
+  <path d="M351 258 L379 250 L391 266 L363 275 Z"
+        fill="#E18A35" stroke="#F2B46B" stroke-width="2"/>
+
+  <!-- Chair -->
+  <g transform="translate(0 -85)">
+  <path d="M520 420 L565 397 L593 412 L548 436 Z"
+        fill="#263443" stroke="#718192" stroke-width="3"/>
+
+  <path d="M548 436 L548 468 L593 445 L593 412"
+        fill="#17222E" stroke="#526170" stroke-width="3"/>
+
+  <path d="M548 468 L555 490 M570 457 L577 480"
+        stroke="url(#metal)" stroke-width="6"
+        stroke-linecap="round"/>
+
+  <!-- Chair base -->
+  <path d="M550 490 L532 501 M555 490 L578 500"
+        stroke="#8999A8" stroke-width="4"
+        stroke-linecap="round"/> 
+  </g>
+  </g>
+</svg>
