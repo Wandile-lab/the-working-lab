@@ -74,6 +74,14 @@ function RoomExperience() {
               aria-hidden="true"
             />
 
+            <img
+              className="room-furniture server-rack-artwork"
+              src="/assets/room/server-rack.svg"
+              alt=""
+              aria-hidden="true"
+              style={{ transform: 'translate(25px, -13px)' }}
+            />
+
             <div className="room-hotspots">
               {roomObjects.map((object, index) => (
                 <button
@@ -84,9 +92,8 @@ function RoomExperience() {
                       : null
                   }
                   type="button"
-                  className={`room-object room-hotspot object-${object.id} ${
-                    selectedObject?.id === object.id ? 'is-selected' : ''
-                  }`}
+                  className={`room-object room-hotspot object-${object.id} ${selectedObject?.id === object.id ? 'is-selected' : ''
+                    }`}
                   style={hotspotPositions[object.id]}
                   onClick={(event) => selectObject(object, event)}
                   aria-pressed={selectedObject?.id === object.id}

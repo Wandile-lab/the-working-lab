@@ -1,0 +1,99 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1000 700"
+     fill="none">
+
+  <title>WANDILE-LAB server rack</title>
+
+  <defs>
+    <linearGradient id="rack-front" x1="635" y1="280" x2="705" y2="440">
+      <stop stop-color="#344454"/>
+      <stop offset="1" stop-color="#17222E"/>
+    </linearGradient>
+
+    <linearGradient id="rack-side" x1="705" y1="316" x2="770" y2="440">
+      <stop stop-color="#263443"/>
+      <stop offset="1" stop-color="#111923"/>
+    </linearGradient>
+
+    <linearGradient id="rack-top" x1="635" y1="245" x2="770" y2="316">
+      <stop stop-color="#647586"/>
+      <stop offset="1" stop-color="#344454"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ground shadow -->
+  <path d="M615 416 L706 369 L792 411 L704 460 Z"
+        fill="#080D13" opacity=".45"/>
+
+  <!-- Rack top -->
+  <path d="M635 280 L700 245 L770 280 L705 316 Z"
+        fill="url(#rack-top)"
+        stroke="#8999A8" stroke-width="3"/>
+
+  <!-- Rack front -->
+  <path d="M635 280 L705 316 L705 440 L635 404 Z"
+        fill="url(#rack-front)"
+        stroke="#8999A8" stroke-width="3"/>
+
+  <!-- Rack side -->
+  <path d="M705 316 L770 280 L770 404 L705 440 Z"
+        fill="url(#rack-side)"
+        stroke="#526170" stroke-width="3"/>
+
+  <!-- Front frame rails -->
+  <path d="M644 294 L644 398 M696 320 L696 429"
+        stroke="#8999A8" stroke-width="3"/>
+
+  <!-- Server unit 1 -->
+  <path d="M651 304 L691 325 L691 345 L651 324 Z"
+        fill="#111923" stroke="#718192" stroke-width="2"/>
+
+  <!-- Server unit 2 -->
+  <path d="M651 332 L691 353 L691 373 L651 352 Z"
+        fill="#111923" stroke="#718192" stroke-width="2"/>
+
+  <!-- Server unit 3 -->
+  <path d="M651 360 L691 381 L691 401 L651 380 Z"
+        fill="#111923" stroke="#718192" stroke-width="2"/>
+
+  <!-- Server status indicators -->
+  <g fill="#527FA5">
+    <circle cx="659" cy="315" r="2.5"/>
+    <circle cx="659" cy="343" r="2.5"/>
+    <circle cx="659" cy="371" r="2.5"/>
+  </g>
+
+  <g fill="#E18A35">
+    <circle cx="667" cy="319" r="2"/>
+    <circle cx="667" cy="347" r="2"/>
+    <circle cx="667" cy="375" r="2"/>
+  </g>
+
+  <!-- Server ventilation -->
+  <g stroke="#526170" stroke-width="2">
+    <path d="M675 320 L685 325"/>
+    <path d="M675 326 L685 331"/>
+    <path d="M675 348 L685 353"/>
+    <path d="M675 354 L685 359"/>
+    <path d="M675 376 L685 381"/>
+    <path d="M675 382 L685 387"/>
+  </g>
+
+  <!-- Side ventilation panels -->
+  <g stroke="#526170" stroke-width="2">
+    <path d="M717 330 L758 307"/>
+    <path d="M717 339 L758 316"/>
+    <path d="M717 348 L758 325"/>
+    <path d="M717 357 L758 334"/>
+    <path d="M717 366 L758 343"/>
+    <path d="M717 375 L758 352"/>
+  </g>
+
+  <!-- Base feet -->
+  <path d="M643 407 L643 418 L652 423 L652 412"
+        fill="#111923" stroke="#526170" stroke-width="2"/>
+  <path d="M695 435 L695 447 L705 452 L705 440"
+        fill="#111923" stroke="#526170" stroke-width="2"/>
+
+</svg>
