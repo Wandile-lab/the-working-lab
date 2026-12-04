@@ -6,6 +6,15 @@ import { roomObjects } from './roomObjects'
 import type { RoomObject } from './roomObjects'
 import type { MouseEvent } from 'react'
 
+const hotspotPositions: Record<string, { left: string; top: string }> = {
+  workstation: { left: '39%', top: '48%' },
+  'server-rack': { left: '73%', top: '43%' },
+  whiteboard: { left: '55%', top: '20%' },
+  notebook: { left: '48%', top: '43%' },
+  archive: { left: '29%', top: '49%' },
+  monitor: { left: '67%', top: '55%' },
+}
+
 function RoomExperience() {
   const [selectedObject, setSelectedObject] =
     useState<RoomObject | null>(null)
@@ -50,35 +59,41 @@ function RoomExperience() {
         </div>
 
         <div className="room-floor">
-          <div className="room-objects">
-            {roomObjects.map((object, index) => (
-              <button
-                key={object.id}
-                ref={
-                  selectedObject?.id === object.id
-                    ? triggerRef
-                    : null
-                }
-                type="button"
-                className={`room-object object-${object.id} ${
-                  selectedObject?.id === object.id ? 'is-selected' : ''
-                }`}
-                onClick={(event) => selectObject(object, event)}
-                aria-pressed={selectedObject?.id === object.id}
-              >
-                <span className="object-number">
-                  {String(index + 1).padStart(2, '0')}
-                </span>
+          <div className="room-scene">
+            <img
+              className="room-shell"
+              src="/assets/room/room-shell.svg"
+              alt=""
+              aria-hidden="true"
+            />
 
-                <span className="object-symbol" aria-hidden="true">
-                  {['⌘', '▥', '⌗', '▤', '▣', '◉'][index]}
-                </span>
+            <div className="room-hotspots">
+              {roomObjects.map((object, index) => (
+                <button
+                  key={object.id}
+                  ref={
+                    selectedObject?.id === object.id
+                      ? triggerRef
+                      : null
+                  }
+                  type="button"
+                  className={`room-object room-hotspot object-${object.id} ${
+                    selectedObject?.id === object.id ? 'is-selected' : ''
+                  }`}
+                  style={hotspotPositions[object.id]}
+                  onClick={(event) => selectObject(object, event)}
+                  aria-pressed={selectedObject?.id === object.id}
+                >
+                  <span className="object-number">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
 
-                <span className="object-label">
-                  {object.label}
-                </span>
-              </button>
-            ))}
+                  <span className="object-label">
+                    {object.label}
+                  </span>
+                </button>
+              ))}
+            </div>
           </div>
         </div>
 

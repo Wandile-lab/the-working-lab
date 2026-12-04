@@ -97,7 +97,7 @@
   line-height: 1.08;
 }
 
-.home-intro > p:last-child {
+.home-intro>p:last-child {
   color: rgba(233, 228, 217, 0.65);
 }
 
@@ -142,53 +142,87 @@
   flex: 1;
   display: grid;
   place-items: center;
-  padding: 2rem;
+  min-height: 0;
+  padding: 1rem;
 }
 
-.room-objects {
-  width: min(100%, 650px);
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
+.room-scene {
+  position: relative;
+  width: min(100%, 850px);
+  aspect-ratio: 10 / 7;
+  isolation: isolate;
+}
+
+.room-shell {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
+}
+
+.room-hotspots {
+  position: absolute;
+  inset: 0;
 }
 
 .room-object {
-  min-height: 130px;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  min-height: 0;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
   align-items: flex-start;
-  padding: 1rem;
-  border: 1px solid rgba(233, 228, 217, 0.15);
-  border-radius: 6px;
-  background: rgba(17, 25, 35, 0.8);
+  justify-content: center;
+  gap: 0.3rem;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid rgba(233, 228, 217, 0.35);
+  border-radius: 5px;
+  background: rgba(17, 25, 35, 0.92);
+  color: var(--color-ivory);
   cursor: pointer;
   text-align: left;
+  white-space: nowrap;
   transition:
     border-color var(--transition-fast),
     background var(--transition-fast),
+    box-shadow var(--transition-fast),
     transform var(--transition-fast);
 }
 
 .room-object:hover,
 .room-object.is-selected {
+  z-index: 2;
   border-color: var(--color-orange);
-  background: rgba(225, 138, 53, 0.09);
-  transform: translateY(-3px);
+  background: rgba(225, 138, 53, 0.18);
+  box-shadow: 0 0 18px rgba(225, 138, 53, 0.2);
+  transform: translate(-50%, -55%);
 }
 
 .object-number {
-  color: rgba(233, 228, 217, 0.45);
-}
-
-.object-symbol {
   color: var(--color-orange);
-  font-size: 1.7rem;
 }
 
 .object-label {
-  font-size: 0.85rem;
+  font-size: 0.75rem;
   font-weight: 500;
+}
+
+@media (max-width: 520px) {
+  .room-floor {
+    padding: 0.5rem;
+  }
+
+  .room-object {
+    padding: 0.4rem 0.5rem;
+  }
+
+  .object-label {
+    font-size: 0.6rem;
+  }
 }
 
 .side-panel {
@@ -259,6 +293,7 @@
 }
 
 @media (max-width: 850px) {
+
   .room-experience,
   .room-experience:has(.side-panel.is-open) {
     grid-template-columns: minmax(0, 1fr);
